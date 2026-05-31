@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gêneros Musicais — Notas & Compassos</title>
+  <meta name="description" content="Explore os principais gêneros musicais: jazz, rock, samba, eletrônica e muito mais. Entenda a origem, características e influências de cada estilo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a href="./index.html" class="site-logo" aria-label="Notas & Compassos - Página inicial">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-width="1.5"/>
+          <ellipse cx="13" cy="24" rx="4" ry="2.5" fill="currentColor"/>
+          <ellipse cx="23" cy="21" rx="4" ry="2.5" fill="currentColor"/>
+          <line x1="17" y1="24" x2="17" y2="10" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="27" y1="21" x2="27" y2="8" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="17" y1="10" x2="27" y2="8" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span class="logo-text">Notas <em>&amp;</em> Compassos</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul role="list">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li><a href="./generos.html" class="nav-link active" aria-current="page">Gêneros Musicais</a></li>
+          <li><a href="./artistas.html" class="nav-link">Artistas em Destaque</a></li>
+          <li><a href="./historia.html" class="nav-link">História da Música</a></li>
+          <li><a href="./contatos.html" class="nav-link">Contatos</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Alternar modo claro/escuro">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="Navegação mobile">
+        <ul role="list">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li><a href="./generos.html" class="nav-link active">Gêneros Musicais</a></li>
+          <li><a href="./artistas.html" class="nav-link">Artistas em Destaque</a></li>
+          <li><a href="./historia.html" class="nav-link">História da Música</a></li>
+          <li><a href="./contatos.html" class="nav-link">Contatos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero" aria-label="Cabeçalho da página">
+      <div class="container">
+        <p class="hero-eyebrow">Explore</p>
+        <h1 class="page-hero-title">Gêneros Musicais</h1>
+        <p class="page-hero-subtitle">Do jazz ao samba, do rock ao K-Pop — cada gênero é um universo com sua própria linguagem, história e emoção.</p>
+      </div>
+    </section>
+
+    <section class="section-padding" aria-labelledby="generos-intro">
+      <div class="container">
+        <div class="editorial-intro">
+          <!-- Jazz band ao vivo como imagem editorial de abertura -->
+          <img
+            src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/65d6b9b93cfa522e7e27e618c04e757b96186147.jpg"
+            alt="Orquestra de jazz do Lincoln Center no palco — metais, saxofones e bateria sob iluminação de concerto"
+            width="800" height="533" loading="lazy"
+            class="editorial-img"
+          />
+          <div class="editorial-text">
+            <h2 id="generos-intro">Por que os gêneros musicais importam?</h2>
+            <p>Os gêneros musicais são mais do que categorias — são janelas para culturas, épocas e experiências humanas. Quando você ouve um blues, sente a dor e a resiliência do sul dos Estados Unidos. Quando escuta um samba, percebe a ginga e a alegria do Brasil. Cada gênero carrega consigo uma cosmologia sonora.</p>
+            <p>Nesta seção, exploramos os principais gêneros com profundidade: suas origens, características sonoras, artistas fundamentais e influências culturais. Você não precisa escolher um favorito — pode amar todos eles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-offset" aria-labelledby="generos-lista">
+      <div class="container">
+        <h2 id="generos-lista" class="section-title">Os grandes gêneros</h2>
+        <div class="genre-grid">
+
+          <!-- JAZZ: banda de jazz ao vivo com metais -->
+          <article class="genre-card" aria-labelledby="jazz-title">
+            <img
+              src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/ca52028e69f3d3d8eef6c1482e9444643ce41f42.jpg"
+              alt="Dois músicos de jazz tocando ao vivo — saxofone e trompete num clube com iluminação azul"
+              width="750" height="562" loading="lazy" class="genre-card-img"
+            />
+            <div class="genre-card-body">
+              <span class="genre-tag">Origens: EUA, séc. XX</span>
+              <h3 id="jazz-title">Jazz</h3>
+              <p>Nascido nas comunidades afro-americanas de Nova Orleans, o jazz combina improvisação, blues e ritmos africanos. É a música da liberdade — cada performance é única.</p>
+              <ul class="genre-icons-list" aria-label="Artistas icônicos do jazz">
+                <li>Miles Davis</li><li>Coltrane</li><li>Billie Holiday</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- SAMBA: escola de samba no carnaval -->
+          <article class="genre-card" aria-labelledby="samba-title">
+            <img
+              src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/1ce99d292d4b4b36a4504b72160e5e4a31d8ba94.jpg"
+              alt="Passista de escola de samba com fantasia de plumas verdes dançando no sambódromo"
+              width="2560" height="1709" loading="lazy" class="genre-card-img"
+            />
+            <div class="genre-card-body">
+              <span class="genre-tag">Origens: Brasil, séc. XIX</span>
+              <h3 id="samba-title">Samba</h3>
+              <p>O ritmo que define o Brasil. O samba nasceu das tradições africanas trazidas pelos escravizados e floresceu nos morros cariocas. É símbolo de resistência e celebração.</p>
+              <ul class="genre-icons-list" aria-label="Artistas icônicos do samba">
+                <li>Cartola</li><li>Clara Nunes</li><li>Zeca Pagodinho</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- ROCK: banda de rock no palco com pirotecnia -->
+          <article class="genre-card" aria-labelledby="rock-title">
+            <img
+              src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/e2185eadf2435cfbe7848dadbf41d085e4969566.jpg"
+              alt="Banda de rock no palco com pirotecnia e multidão em show ao vivo"
+              width="1200" height="800" loading="lazy" class="genre-card-img"
+            />
+            <div class="genre-card-body">
+              <span class="genre-tag">Origens: EUA/UK, anos 1950</span>
+              <h3 id="rock-title">Rock</h3>
+              <p>Guitarra elétrica, bateria marcante e uma atitude de rebeldia. Do rock'n'roll clássico ao metal, passando pelo punk e o grunge, o rock moldou gerações inteiras.</p>
+              <ul class="genre-icons-list" aria-label="Artistas icônicos do rock">
+                <li>The Beatles</li><li>Led Zeppelin</li><li>Nirvana</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- MPB: violonista com estilo tropicalista -->
+          <article class="genre-card" aria-labelledby="mpb-title">
+            <img
+              src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/963e94c29bebd34b93ac33f26f80f73ee6329563.jpg"
+              alt="Músico brasileiro sentado no banquinho tocando violão no palco — estilo MPB tropicalista"
+              width="1600" height="2290" loading="lazy" class="genre-card-img"
+            />
+            <div class="genre-card-body">
+              <span class="genre-tag">Origens: Brasil, anos 1960</span>
+              <h3 id="mpb-title">MPB</h3>
+              <p>A Música Popular Brasileira é uma síntese extraordinária: samba, bossa nova, música nordestina, jazz e rock, tudo misturado com letras poéticas de alto nível.</p>
+              <ul class="genre-icons-list" aria-label="Artistas icônicos da MPB">
+                <li>Elis Regina</li><li>Gilberto Gil</li><li>Caetano Veloso</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- ELETRÔNICA: DJ em festival -->
+          <article class="genre-card" aria-labelledby="eletronica-title">
+            <img
+              src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/99edc152be755476fbc64def3f30913b057cfcbf.jpg"
+              alt="DJ no palco de festival de música eletrônica com braços levantados e multidão sob luzes coloridas"
+              width="900" height="600" loading="lazy" class="genre-card-img"
+            />
+            <div class="genre-card-body">
+              <span class="genre-tag">Origens: Europa/EUA, anos 1970</span>
+              <h3 id="eletronica-title">Música Eletrônica</h3>
+              <p>Sintetizadores, baterias eletrônicas e computadores como instrumentos. Do house ao techno, da ambient ao drum and bass, a música eletrônica reinventou o que é possível sonoramente.</p>
+              <ul class="genre-icons-list" aria-label="Artistas icônicos da eletrônica">
+                <li>Daft Punk</li><li>Kraftwerk</li><li>Aphex Twin</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- CLÁSSICA: orquestra em sala de concertos -->
+          <article class="genre-card" aria-labelledby="classica-title">
+            <img
+              src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/654311169c91b20641bbd19e66f3894c6ec236ff.jpg"
+              alt="Grande orquestra sinfônica se apresentando em sala de concertos clássica com plateia lotada"
+              width="1440" height="960" loading="lazy" class="genre-card-img"
+            />
+            <div class="genre-card-body">
+              <span class="genre-tag">Origens: Europa, sécs. XI–XIX</span>
+              <h3 id="classica-title">Música Clássica</h3>
+              <p>Séculos de composição codificada em partituras. As sinfonias de Beethoven, as óperas de Verdi, os concertos de Mozart — um legado que ainda ecoa nos filmes, games e na MPB.</p>
+              <ul class="genre-icons-list" aria-label="Compositores icônicos da música clássica">
+                <li>Bach</li><li>Mozart</li><li>Beethoven</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section" aria-label="Citação">
+      <div class="container container-narrow text-center">
+        <blockquote class="pull-quote">
+          <p>"Sem música, a vida seria um erro."</p>
+          <footer><cite>— Friedrich Nietzsche</cite></footer>
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="./index.html" class="site-logo" aria-label="Notas & Compassos">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-width="1.5"/>
+            <ellipse cx="13" cy="24" rx="4" ry="2.5" fill="currentColor"/>
+            <ellipse cx="23" cy="21" rx="4" ry="2.5" fill="currentColor"/>
+            <line x1="17" y1="24" x2="17" y2="10" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="27" y1="21" x2="27" y2="8" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="17" y1="10" x2="27" y2="8" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <span class="logo-text">Notas <em>&amp;</em> Compassos</span>
+        </a>
+        <p class="footer-tagline">Um blog sobre a arte de ouvir.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
+        <h3 class="footer-nav-title">Páginas</h3>
+        <ul role="list">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./generos.html">Gêneros Musicais</a></li>
+          <li><a href="./artistas.html">Artistas em Destaque</a></li>
+          <li><a href="./historia.html">História da Música</a></li>
+          <li><a href="./contatos.html">Contatos</a></li>
+        </ul>
+      </nav>
+      <div class="footer-info">
+        <p class="footer-copy">&copy; 2026 Notas &amp; Compassos. Feito com ♪ e HTML.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/main.js" defer></script>
+</body>
+</html>

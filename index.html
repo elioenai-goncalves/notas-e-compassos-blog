@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notas & Compassos — Blog de Música</title>
+  <meta name="description" content="Notas & Compassos: seu espaço para descobrir gêneros musicais, artistas em destaque, curiosidades da história da música e as melhores recomendações de álbuns." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a href="./index.html" class="site-logo" aria-label="Notas & Compassos - Página inicial">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-width="1.5"/>
+          <ellipse cx="13" cy="24" rx="4" ry="2.5" fill="currentColor"/>
+          <ellipse cx="23" cy="21" rx="4" ry="2.5" fill="currentColor"/>
+          <line x1="17" y1="24" x2="17" y2="10" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="27" y1="21" x2="27" y2="8" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="17" y1="10" x2="27" y2="8" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span class="logo-text">Notas <em>&amp;</em> Compassos</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul role="list">
+          <li><a href="./index.html" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="./generos.html" class="nav-link">Gêneros Musicais</a></li>
+          <li><a href="./artistas.html" class="nav-link">Artistas em Destaque</a></li>
+          <li><a href="./historia.html" class="nav-link">História da Música</a></li>
+          <li><a href="./contatos.html" class="nav-link">Contatos</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Alternar modo claro/escuro">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="Navegação mobile">
+        <ul role="list">
+          <li><a href="./index.html" class="nav-link active">Home</a></li>
+          <li><a href="./generos.html" class="nav-link">Gêneros Musicais</a></li>
+          <li><a href="./artistas.html" class="nav-link">Artistas em Destaque</a></li>
+          <li><a href="./historia.html" class="nav-link">História da Música</a></li>
+          <li><a href="./contatos.html" class="nav-link">Contatos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero" aria-label="Boas-vindas">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Bem-vindo ao blog</p>
+        <h1 class="hero-title">O som que move<br><em>o mundo</em></h1>
+        <p class="hero-subtitle">Notas &amp; Compassos é o seu espaço para explorar a riqueza da música — dos grandes gêneros aos artistas que moldaram gerações, das origens históricas ao álbum perfeito para ouvir agora.</p>
+        <div class="hero-cta-group">
+          <a href="./generos.html" class="btn btn-primary">Explorar Gêneros</a>
+          <a href="./artistas.html" class="btn btn-ghost">Ver Artistas</a>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1200 80" preserveAspectRatio="none"><path d="M0,40 C300,80 900,0 1200,40 L1200,80 L0,80 Z" fill="var(--color-bg)"/></svg>
+      </div>
+    </section>
+
+    <section class="about-section section-padding" aria-labelledby="about-heading">
+      <div class="container container-narrow">
+        <h2 id="about-heading" class="section-title text-center">O que é Notas &amp; Compassos?</h2>
+        <p class="lead text-center">Somos um blog dedicado a todos que amam música — do iniciante curioso ao melômano apaixonado. Aqui você encontra conteúdo aprofundado, escrito com paixão, sobre os mais variados aspectos da arte musical.</p>
+        <div class="about-grid">
+          <div class="about-item">
+            <span class="about-icon" aria-hidden="true">🎸</span>
+            <h3>Gêneros Musicais</h3>
+            <p>Mergulhe nos universos do jazz, rock, MPB, eletrônica e muito mais. Entenda o que define cada estilo e sua influência na cultura.</p>
+          </div>
+          <div class="about-item">
+            <span class="about-icon" aria-hidden="true">🎤</span>
+            <h3>Artistas em Destaque</h3>
+            <p>Perfis detalhados de artistas que marcaram — e continuam marcando — a história da música mundial e brasileira.</p>
+          </div>
+          <div class="about-item">
+            <span class="about-icon" aria-hidden="true">📻</span>
+            <h3>História da Música</h3>
+            <p>Da música clássica ao streaming moderno, trace a linha do tempo de como a humanidade criou e evoluiu suas formas musicais.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-section section-padding" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="featured-heading" class="section-title">Conteúdos em Destaque</h2>
+          <p class="section-subtitle">Selecione um tema e aprofunde seu conhecimento musical</p>
+        </div>
+
+        <div class="featured-grid">
+
+          <!-- Card 1: Gêneros Musicais — banda de jazz ao vivo -->
+          <article class="featured-card featured-card--large" aria-labelledby="card-generos">
+            <a href="./generos.html" class="card-image-link" aria-label="Ir para Gêneros Musicais">
+              <img
+                src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/d7f96d14936d56533d38f7439456a8ad837e26b9.jpg"
+                alt="Preservation Hall Jazz Band tocando ao vivo — metais, saxofone e percussão no palco"
+                width="1080" height="747" loading="lazy"
+                class="card-image"
+              />
+            </a>
+            <div class="card-body">
+              <span class="card-category">Música</span>
+              <h3 id="card-generos" class="card-title">
+                <a href="./generos.html">Gêneros Musicais: do Jazz ao K-Pop</a>
+              </h3>
+              <p class="card-description">Uma viagem por jazz, samba, rock, eletrônica e muito mais. Descubra o que torna cada gênero único, suas origens e os artistas que os definiram.</p>
+              <a href="./generos.html" class="card-link">Explorar gêneros →</a>
+            </div>
+          </article>
+
+          <!-- Card 2: Artistas — Miles Davis tocando -->
+          <article class="featured-card" aria-labelledby="card-artistas">
+            <a href="./artistas.html" class="card-image-link" aria-label="Ir para Artistas em Destaque">
+              <img
+                src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/a3fccc3869b37eea9f9c27cdd48e05de402bf346.jpg"
+                alt="Miles Davis tocando trompete no palco, com suéter vermelho e iluminação dramática"
+                width="1800" height="1200" loading="lazy"
+                class="card-image"
+              />
+            </a>
+            <div class="card-body">
+              <span class="card-category">Artistas</span>
+              <h3 id="card-artistas" class="card-title">
+                <a href="./artistas.html">Artistas que Definiram Épocas</a>
+              </h3>
+              <p class="card-description">Perfis de ícones como Miles Davis, Elis Regina, David Bowie e outros que transformaram a música em arte atemporal.</p>
+              <a href="./artistas.html" class="card-link">Ver artistas →</a>
+            </div>
+          </article>
+
+          <!-- Card 3: História — coleção de discos de vinil -->
+          <article class="featured-card" aria-labelledby="card-historia">
+            <a href="./historia.html" class="card-image-link" aria-label="Ir para História da Música">
+              <img
+                src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/71d64bb5d49a8fb9210691f2326508738adccc09.jpg"
+                alt="Coleção de discos de vinil coloridos em caixa de papelão sobre piso de madeira"
+                width="1200" height="800" loading="lazy"
+                class="card-image"
+              />
+            </a>
+            <div class="card-body">
+              <span class="card-category">História</span>
+              <h3 id="card-historia" class="card-title">
+                <a href="./historia.html">A Linha do Tempo da Música</a>
+              </h3>
+              <p class="card-description">Do cantochão medieval à era do streaming: como a música evoluiu junto com a humanidade ao longo dos séculos.</p>
+              <a href="./historia.html" class="card-link">Ler história →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section" aria-label="Citação musical">
+      <div class="container container-narrow text-center">
+        <blockquote class="pull-quote">
+          <p>"A música é a shorthand da emoção."</p>
+          <footer><cite>— Leon Tolstói</cite></footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="newsletter-section section-padding" aria-labelledby="newsletter-heading">
+      <div class="container container-narrow text-center">
+        <h2 id="newsletter-heading" class="section-title">Fique por dentro</h2>
+        <p>Receba os melhores artigos sobre música direto no seu e-mail, sem spam.</p>
+        <form class="newsletter-form" aria-label="Formulário de newsletter" onsubmit="handleNewsletter(event)">
+          <label for="email-input" class="sr-only">Seu endereço de e-mail</label>
+          <input id="email-input" type="email" placeholder="seu@email.com" required autocomplete="email" />
+          <button type="submit" class="btn btn-primary">Assinar</button>
+        </form>
+        <p id="newsletter-feedback" class="newsletter-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="./index.html" class="site-logo" aria-label="Notas & Compassos">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-width="1.5"/>
+            <ellipse cx="13" cy="24" rx="4" ry="2.5" fill="currentColor"/>
+            <ellipse cx="23" cy="21" rx="4" ry="2.5" fill="currentColor"/>
+            <line x1="17" y1="24" x2="17" y2="10" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="27" y1="21" x2="27" y2="8" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="17" y1="10" x2="27" y2="8" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <span class="logo-text">Notas <em>&amp;</em> Compassos</span>
+        </a>
+        <p class="footer-tagline">Um blog sobre a arte de ouvir.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
+        <h3 class="footer-nav-title">Páginas</h3>
+        <ul role="list">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./generos.html">Gêneros Musicais</a></li>
+          <li><a href="./artistas.html">Artistas em Destaque</a></li>
+          <li><a href="./historia.html">História da Música</a></li>
+          <li><a href="./contatos.html">Contatos</a></li>
+        </ul>
+      </nav>
+      <div class="footer-info">
+        <p class="footer-copy">&copy; 2026 Notas &amp; Compassos. Feito com ♪ e HTML.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/main.js" defer></script>
+</body>
+</html>

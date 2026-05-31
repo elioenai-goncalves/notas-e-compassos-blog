@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artistas em Destaque — Notas & Compassos</title>
+  <meta name="description" content="Perfis de artistas que moldaram a história da música: Miles Davis, Elis Regina, David Bowie, Caetano Veloso e muito mais." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a href="./index.html" class="site-logo" aria-label="Notas & Compassos - Página inicial">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-width="1.5"/>
+          <ellipse cx="13" cy="24" rx="4" ry="2.5" fill="currentColor"/>
+          <ellipse cx="23" cy="21" rx="4" ry="2.5" fill="currentColor"/>
+          <line x1="17" y1="24" x2="17" y2="10" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="27" y1="21" x2="27" y2="8" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="17" y1="10" x2="27" y2="8" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span class="logo-text">Notas <em>&amp;</em> Compassos</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul role="list">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li><a href="./generos.html" class="nav-link">Gêneros Musicais</a></li>
+          <li><a href="./artistas.html" class="nav-link active" aria-current="page">Artistas em Destaque</a></li>
+          <li><a href="./historia.html" class="nav-link">História da Música</a></li>
+          <li><a href="./contatos.html" class="nav-link">Contatos</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Alternar modo claro/escuro">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="Navegação mobile">
+        <ul role="list">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li><a href="./generos.html" class="nav-link">Gêneros Musicais</a></li>
+          <li><a href="./artistas.html" class="nav-link active">Artistas em Destaque</a></li>
+          <li><a href="./historia.html" class="nav-link">História da Música</a></li>
+          <li><a href="./contatos.html" class="nav-link">Contatos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero" aria-label="Cabeçalho da página">
+      <div class="container">
+        <p class="hero-eyebrow">Perfis</p>
+        <h1 class="page-hero-title">Artistas em Destaque</h1>
+        <p class="page-hero-subtitle">Conheça as histórias por trás dos sons que marcaram gerações — ícones que transformaram a música em legado eterno.</p>
+      </div>
+    </section>
+
+    <!-- MILES DAVIS: foto real tocando trompete no palco -->
+    <section class="section-padding" aria-labelledby="miles-heading">
+      <div class="container">
+        <div class="artist-feature">
+          <div class="artist-feature-media">
+            <img
+              src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/02f086243e7ebabb42838d0f5673265cd54d5097.jpg"
+              alt="Miles Davis tocando trompete — retrato em preto e branco com expressão concentrada"
+              width="1920" height="1472" loading="lazy"
+              class="artist-portrait"
+            />
+          </div>
+          <div class="artist-feature-content">
+            <span class="card-category">Jazz · EUA</span>
+            <h2 id="miles-heading">Miles Davis</h2>
+            <p class="artist-years">1926 – 1991</p>
+            <p>Nenhum músico de jazz reinventou a si mesmo tantas vezes quanto Miles Davis. De bebop a cool jazz, do modal ao jazz-rock fusion, cada fase sua era uma revolução. <em>Kind of Blue</em> (1959) permanece o álbum de jazz mais vendido de todos os tempos.</p>
+            <p>Sua habilidade não estava só em tocar — estava em <strong>ouvir silêncio</strong>. Davis costumava dizer que a música está tanto nas notas que você não toca quanto nas que você toca.</p>
+            <div class="artist-albums">
+              <h3>Álbuns essenciais</h3>
+              <ul role="list">
+                <li><span class="album-title">Kind of Blue</span> <span class="album-year">1959</span></li>
+                <li><span class="album-title">Bitches Brew</span> <span class="album-year">1970</span></li>
+                <li><span class="album-title">Sketches of Spain</span> <span class="album-year">1960</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ELIS REGINA: foto real -->
+    <section class="section-padding bg-offset" aria-labelledby="elis-heading">
+      <div class="container">
+        <div class="artist-feature artist-feature--reversed">
+          <div class="artist-feature-media">
+            <img
+              src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/eafa3691f9f9c3f955c5db68d585e10eb9773db1.jpg"
+              alt="Elis Regina sorrindo e cantando no palco — fotografia em preto e branco com microfone"
+              width="1200" height="900" loading="lazy"
+              class="artist-portrait"
+            />
+          </div>
+          <div class="artist-feature-content">
+            <span class="card-category">MPB · Brasil</span>
+            <h2 id="elis-heading">Elis Regina</h2>
+            <p class="artist-years">1945 – 1982</p>
+            <p>Chamada de "Pimentinha" por sua energia explosiva no palco, Elis Regina é considerada a maior intérprete da música popular brasileira. Sua voz — ao mesmo tempo poderosa e delicada — deu vida a obras-primas da MPB.</p>
+            <p>Em parceria com Tom Jobim no antológico disco <em>Elis &amp; Tom</em> (1974), ela gravou aquela que muitos consideram a <strong>interpretação perfeita de "Águas de Março"</strong> — eleita em diversas pesquisas como a melhor canção brasileira do século XX.</p>
+            <div class="artist-albums">
+              <h3>Álbuns essenciais</h3>
+              <ul role="list">
+                <li><span class="album-title">Elis &amp; Tom</span> <span class="album-year">1974</span></li>
+                <li><span class="album-title">Falso Brilhante</span> <span class="album-year">1976</span></li>
+                <li><span class="album-title">Transversal do Tempo</span> <span class="album-year">1978</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUTROS ARTISTAS: fotos reais -->
+    <section class="section-padding" aria-labelledby="mais-artistas">
+      <div class="container">
+        <h2 id="mais-artistas" class="section-title">Mais artistas imprescindíveis</h2>
+        <div class="artist-grid">
+
+          <!-- David Bowie: foto real no palco -->
+          <article class="artist-card" aria-labelledby="bowie-name">
+            <img
+              src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/0f324f3760afc2006fc5d79837d8b0d1b48c2a2b.jpg"
+              alt="David Bowie no palco com traje listrado brilhante segurando microfone"
+              width="1230" height="1600" loading="lazy"
+              class="artist-card-img"
+            />
+            <h3 id="bowie-name">David Bowie</h3>
+            <p class="artist-card-genre">Rock / Art Rock · UK</p>
+            <p>Ziggy Stardust, Aladdin Sane, o Duque Branco — Bowie não era apenas músico, era personagem. Cada álbum uma reinvenção. <em>Heroes</em>, <em>Hunky Dory</em> e <em>Station to Station</em> são marcos da música moderna.</p>
+          </article>
+
+          <!-- Caetano Veloso: foto real -->
+          <article class="artist-card" aria-labelledby="caetano-name">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Caetano_Veloso_%28cropped%29.jpg"
+              alt="Caetano Veloso — retrato com cabelos prateados, óculos e fone de ouvido"
+              width="963" height="1328" loading="lazy"
+              class="artist-card-img"
+            />
+            <h3 id="caetano-name">Caetano Veloso</h3>
+            <p class="artist-card-genre">MPB / Tropicália · Brasil</p>
+            <p>Líder do movimento tropicalista, Caetano sempre desafiou fronteiras — musicais, políticas e culturais. Sua discografia é um dos maiores patrimônios da música latina.</p>
+          </article>
+
+          <!-- John Coltrane: foto real com saxofone -->
+          <article class="artist-card" aria-labelledby="coltrane-name">
+            <img
+              src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/7095f6ad02c5a1dac3c4a8171c48e1dd69895f7a.jpg"
+              alt="John Coltrane tocando saxofone alto — fotografia em preto e branco com terno e iluminação dramática"
+              width="1137" height="1441" loading="lazy"
+              class="artist-card-img"
+            />
+            <h3 id="coltrane-name">John Coltrane</h3>
+            <p class="artist-card-genre">Jazz · EUA</p>
+            <p>Seu saxofone tenor parecia carregar toda a espiritualidade humana. <em>A Love Supreme</em> (1965) é uma das obras mais profundas já gravadas — música como prece.</p>
+          </article>
+
+          <!-- Björk: foto real icônica -->
+          <article class="artist-card" aria-labelledby="bjork-name">
+            <img
+              src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/44a0218bc2511e025b9234e6b607150f91099255.jpg"
+              alt="Björk com elaborada escultura de cabelo vermelho e maquiagem artística sobre fundo branco"
+              width="1080" height="1440" loading="lazy"
+              class="artist-card-img"
+            />
+            <h3 id="bjork-name">Björk</h3>
+            <p class="artist-card-genre">Art Pop / Eletrônica · Islândia</p>
+            <p>Islandesa de espírito livre, Björk construiu uma carreira inteiramente baseada na recusa de convenções. <em>Homogenic</em> e <em>Vespertine</em> são obras de arte totais.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="./index.html" class="site-logo" aria-label="Notas & Compassos">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-width="1.5"/>
+            <ellipse cx="13" cy="24" rx="4" ry="2.5" fill="currentColor"/>
+            <ellipse cx="23" cy="21" rx="4" ry="2.5" fill="currentColor"/>
+            <line x1="17" y1="24" x2="17" y2="10" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="27" y1="21" x2="27" y2="8" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="17" y1="10" x2="27" y2="8" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <span class="logo-text">Notas <em>&amp;</em> Compassos</span>
+        </a>
+        <p class="footer-tagline">Um blog sobre a arte de ouvir.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
+        <h3 class="footer-nav-title">Páginas</h3>
+        <ul role="list">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./generos.html">Gêneros Musicais</a></li>
+          <li><a href="./artistas.html">Artistas em Destaque</a></li>
+          <li><a href="./historia.html">História da Música</a></li>
+          <li><a href="./contatos.html">Contatos</a></li>
+        </ul>
+      </nav>
+      <div class="footer-info">
+        <p class="footer-copy">&copy; 2026 Notas &amp; Compassos. Feito com ♪ e HTML.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/main.js" defer></script>
+</body>
+</html>
